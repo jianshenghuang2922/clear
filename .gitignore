@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# 构建产物
+build/
+dist/
+*.spec.bak
+
+# 本地数据与日志
+data/
+*.log
+.workbuddy-ai/
+
+# 背景素材由 build_assets.py 本地生成，不入库
+assets/bg/*.bin
+assets/bg/*.jpg
+assets/bg/meta.json
+
+# 调试截图 / 临时文件
+*.png
+*.jpg
+_*.py
+!assets/winopt.ico
+.DS_Store
+Thumbs.db
